@@ -12,4 +12,4 @@ GitHub Actions repeats the host suite and the ESP32-S3 build on Ubuntu for pushe
 
 ## Physical checks pending
 
-The profile comes from meter captures and operator comparisons of temperature, pressure, and actual flow with the display. This repository build was compiled without flashing a device. Per-building profile confirmation, OLED and RS485 behavior on the V3.4 board, real NVS and LittleFS persistence, a 24-hour run, and physical rollover remain open. The [operating guide](OPERATING_GUIDE.md#checking-a-connection) lists the first checks to run with the meter connected.
+The profile comes from meter captures and operator comparisons of temperature, pressure, and actual flow with the display. This repository build was compiled without flashing a device. Per-installation profile confirmation, OLED and RS485 behavior on the V3.4 board, real NVS and LittleFS persistence, a 24-hour run, and physical rollover remain open. The [operating guide](OPERATING_GUIDE.md#checking-a-connection) lists the first checks to run with the meter connected.

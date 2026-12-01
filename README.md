@@ -1,8 +1,10 @@
 # Midea UNILAND Flow Meter
 
-Firmware and technical documentation for gas flow meter data acquisition in UNILAND Buildings A and B. The Heltec WiFi LoRa 32 V3.4 (ESP32-S3) reads a mapped gas turbine meter over RS485 Modbus RTU, shows the latest readings on its OLED, and records them over USB serial and in LittleFS.
+Standalone firmware and technical documentation for reading a gas turbine flow meter (GB/T 18940 type, profile key `gas-turbine`). The Heltec WiFi LoRa 32 V3.4 (ESP32-S3) reads the meter over RS485 Modbus RTU, shows the latest readings on its OLED, and records them over USB serial and in LittleFS.
 
-The firmware uses the meter profile established from field captures. Verify the profile on each installation before relying on the readings. LoRa and Wi-Fi telemetry are outside the current firmware, and the [serial data contract](docs/DATA_CONTRACT.md) describes where a downstream integration can start.
+The register map was identified from field captures and compared with the meter display. This repository keeps that profile, its captured response fixtures and the serial data contract as the reference.
+
+For deployment with the website, use the combined Energy Station firmware in [esp32-modbus-energy](https://github.com/gedxxe/esp32-modbus-energy) 4.1.0-rc.1 or later. It runs the same profile in its Gas turbine flow meter mode, alongside the power meter mode, and adds the DS3231 hourly records, alarms and the HTTPS uplink. Its [flow meter guide](https://github.com/gedxxe/esp32-modbus-energy/blob/main/docs/FLOW_METER.md) covers wiring on the Rev.3 board and website provisioning. This standalone firmware has no Wi-Fi or LoRa telemetry and uses a different RS485 pin assignment (GPIO4/5/6).
 
 ## Build and run
 

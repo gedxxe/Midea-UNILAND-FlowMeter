@@ -1,0 +1,8 @@
+.pio/
+.vscode/
+__pycache__/
+*.log
+/docs/GasFlowMonitor_Manual.pdf
+/gas_samples.csv
+/gas_events.ndjson
+/serial_capture*.txt

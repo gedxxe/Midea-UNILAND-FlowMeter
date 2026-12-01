@@ -1,0 +1,22 @@
+@page { size: A4; margin: 16mm 16mm 17mm; @bottom-left { content: 'GAS FLOW MONITOR V3 / FIELD MANUAL'; font-size: 8pt; color: #607483; } @bottom-right { content: counter(page) ' / ' counter(pages); font-size: 8pt; color: #607483; } }
+body { font-family: 'DejaVu Sans', sans-serif; font-size: 9.2pt; line-height: 1.43; color:#183044; }
+h1 { font-size: 29pt; line-height: 1.1; margin: 0 0 9pt; color:#006f77; }
+h2 { font-size: 15pt; color:#006f77; border-bottom: 1px solid #b5c8ce; padding-bottom: 4pt; margin-top:18pt; break-after:avoid; }
+p { margin: 6pt 0; orphans: 3; widows:3; }
+strong { color:#183044; }
+table { width:100%; border-collapse:collapse; margin: 7pt 0 10pt; font-size:8.5pt; }
+th { background:#e1eef0; color:#183044; text-align:left; }
+th,td { padding:5pt 6pt; border-bottom:1px solid #d3e0e4; vertical-align:top; }
+tr { break-inside:avoid; } thead { display:table-header-group; }
+pre { background:#eef4f5; border-left:3px solid #006f77; padding:8pt; font-size:8pt; line-height:1.35; white-space:pre-wrap; overflow-wrap:anywhere; break-inside:avoid; }
+code { font-family:'DejaVu Sans Mono',monospace; font-size:.9em; overflow-wrap:anywhere; }
+img { width:100%; max-height: 88mm; object-fit:contain; }
+figure { margin: 9pt 0; break-inside:avoid; } figcaption { font-size:8pt; color:#607483; }
+a { color:#006f77; overflow-wrap:anywhere; }
+li { margin:3pt 0; }
+header#title-block-header { display:none; }
+body { font-size:9pt; line-height:1.40; }
+h2 { margin-top:14pt; }
+th,td { padding:4pt 6pt; }
+img { max-height: 100mm; } h1 { font-size: 25pt; } h2 { break-after: avoid; } code { font-size: .88em; }
+body { margin: 0; padding: 0; max-width: none; }

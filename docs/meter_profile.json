@@ -1,0 +1,46 @@
+{
+  "device": "Gas turbine flow meter, field-identified profile",
+  "slave_id": 1,
+  "baud": 9600,
+  "framing": "8N1",
+  "function_code": 3,
+  "address_basis": "zero_based_pdu",
+  "start": 0,
+  "count": 12,
+  "word_order": "CDAB",
+  "fields": {
+    "temperature": {
+      "address": 0,
+      "unit": "degC"
+    },
+    "pressure": {
+      "address": 2,
+      "unit": "kPa"
+    },
+    "actual_flow": {
+      "address": 4,
+      "unit": "m3/h"
+    },
+    "flow_std": {
+      "address": 6,
+      "unit": "Nm3/h"
+    },
+    "total_high": {
+      "address": 8
+    },
+    "total_low": {
+      "address": 10
+    }
+  },
+  "field_type": "float32",
+  "words_per_field": 2,
+  "total": {
+    "formula": "100*high+low",
+    "type": "float64",
+    "unit": "Nm3"
+  },
+  "standard_temperature_C": 20,
+  "standard_pressure_kPa": 101.325,
+  "status": "field_identified",
+  "rollover_verified": false
+}

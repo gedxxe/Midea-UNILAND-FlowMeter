@@ -10,6 +10,8 @@ For deployment with the website, use the combined Energy Station firmware in [es
 
 Run these commands from the repository root with PlatformIO Core installed. The `heltec_wifi_lora_32_V3` environment targets the V3 board family.
 
+On Windows, this project keeps its PlatformIO packages in `%USERPROFILE%\.platformio-gasflow`. Its `espressif32@6.9.0` toolchain uses Arduino 2.0.17 and needs its own packages alongside the Energy Station's pioarduino toolchain. The first build downloads the packages into the isolated directory. If your shell has no `USERPROFILE`, set `PLATFORMIO_CORE_DIR` to a dedicated directory such as `$HOME/.platformio-gasflow` for this project. Keep any `PLATFORMIO_CORE_DIR` or `PLATFORMIO_PACKAGES_DIR` override scoped to the project that needs it.
+
 ```sh
 pio run -e heltec_wifi_lora_32_V3
 pio run -e heltec_wifi_lora_32_V3 -t upload

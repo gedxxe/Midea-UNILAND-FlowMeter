@@ -26,4 +26,4 @@ jobs:
         with:
           python-version: '3.11'
       - run: python -m pip install platformio==6.1.19
-      - run: pio run -e heltec_wifi_lora_32_V3
+      - run: PLATFORMIO_CORE_DIR="$HOME/.platformio-gasflow" pio run -e heltec_wifi_lora_32_V3
